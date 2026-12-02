@@ -61,7 +61,7 @@ aside h3:first-child{margin-top:0}
 .u b{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .ix{font-size:11px;opacity:.6;width:16px;flex:none}
 .pp{display:flex;flex-wrap:wrap;gap:2px;margin-left:auto;justify-content:flex-end;max-width:45%}
-.pp i{width:6px;height:6px;border-radius:50%;background:#64748b}.pp i.f{background:#16a34a}.pp i.hs{background:#dc2626;box-shadow:0 0 0 1px #7f1d1d}tr.hs td{background:#fee2e2}td.fil{width:1%;white-space:nowrap}.fw{display:flex;align-items:center;gap:6px}.fs{flex:none;width:18px;height:18px;border-radius:50%;border:1px solid #64748b;background:repeating-linear-gradient(45deg,#e5e7eb 0 3px,#fff 3px 6px)}.fw select{min-width:104px}.rp .fs{display:inline-block;width:12px;height:12px;border-radius:50%;border:1px solid #555;vertical-align:middle;margin-right:4px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pp i{width:6px;height:6px;border-radius:50%;background:#64748b}.pp i.f{background:#16a34a}.pp i[style]{box-shadow:0 0 0 1px rgba(0,0,0,.45)}.pp i.hs{background:#fff;box-shadow:inset 0 0 0 2px #dc2626,0 0 0 1px #7f1d1d}.fct{border-collapse:collapse;width:100%}.fct td,.fct th{padding:4px;text-align:left}.fct input{width:100%;min-width:130px}.fct .fcn{white-space:nowrap;color:#64748b;font-size:13px}.fct button{padding:4px 8px}tr.hs td{background:#fee2e2}td.fil{width:1%;white-space:nowrap}.fw{display:flex;align-items:center;gap:6px}.fs{flex:none;width:18px;height:18px;border-radius:50%;border:1px solid #64748b;background:repeating-linear-gradient(45deg,#e5e7eb 0 3px,#fff 3px 6px)}.fw input{flex:1;min-width:0}.rp .fs{display:inline-block;width:12px;height:12px;border-radius:50%;border:1px solid #555;vertical-align:middle;margin-right:4px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 td.hsc,th.hsc{text-align:center;width:1%;white-space:nowrap;padding-inline:4px}td.hsc input{width:20px;height:20px;accent-color:#dc2626;vertical-align:middle}
 .sc{overflow-x:auto}
 table{border-collapse:collapse;width:100%}
@@ -72,7 +72,7 @@ td:first-child{width:28px;text-align:center;color:var(--mu)}
 #rack .r input{min-width:120px}
 .kc{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:4px}.kc select{width:100%;min-width:0}.kc select:first-child{grid-column:1/-1}
 .cw{display:flex;align-items:center;gap:4px}.cw select{flex:1 1 auto;width:auto;min-width:84px}
-#tb td:nth-child(4){width:42%;min-width:220px}#tb td:nth-child(5){width:1%;min-width:195px}#tb td:nth-child(7){width:20%;min-width:130px}#tb td:nth-child(6){min-width:156px}.ci{flex:none;display:inline-flex;justify-content:center;width:56px}
+#tb td:nth-child(3){width:42%;min-width:220px}#tb td:nth-child(4){width:1%;min-width:195px}#tb td:nth-child(6){width:20%;min-width:130px}#tb td:nth-child(5){min-width:156px}.ci{flex:none;display:inline-flex;justify-content:center;width:56px}
 #pr{display:none}
 #cb,#pbar{display:none;position:absolute;top:8px;left:50%;transform:translateX(-50%);z-index:3;gap:6px;background:var(--pn);padding:6px;border:1px solid var(--bd);border-radius:8px}
 @page{size:A4;margin:12mm}
@@ -84,9 +84,10 @@ body{overscroll-behavior:none}
  #sdt{display:inline-block}#ti{display:none}
  header{flex-wrap:nowrap;overflow-x:auto;gap:4px;padding:6px 8px}header button,header .fb{flex:none;white-space:nowrap}header .sp{flex:none}
  #ov{padding:env(safe-area-inset-top,0px) 0 0}#md{width:100%;max-height:100%;border-radius:0;padding:10px 10px calc(10px + env(safe-area-inset-bottom,0px))}
- #tb table{min-width:900px}#hn{font-size:11px;bottom:6px}}
+ #tb table{min-width:760px}#hn{font-size:11px;bottom:6px}}
 @media (pointer:coarse) and (min-width:900px){.bd{grid-template-columns:350px minmax(0,1fr)}#md{max-width:1000px;margin:auto;border-radius:12px;max-height:94%}#ov{padding:2% 0}body>#tools{padding-inline:max(6px,(100% - 900px)/2)}aside{max-height:38%}}
-@media (pointer:coarse){.kc{grid-template-columns:minmax(0,1fr) 128px}#tb td:nth-child(5){min-width:270px}#tb table{min-width:980px}button,.fb{min-height:40px;padding:8px 12px}input,select,textarea{font-size:16px;min-height:36px}input[type=color]{width:40px;height:36px}.pp i{width:7px;height:7px}}
+@media (pointer:coarse){.kc{grid-template-columns:minmax(0,1fr) 128px}#tb td:nth-child(4){min-width:270px}#tb table{min-width:840px}button,.fb{min-height:40px;padding:8px 12px}input,select,textarea{font-size:16px;min-height:36px}input[type=color]{width:40px;height:36px}.pp i{width:7px;height:7px}}
+@media (max-width:600px){.hm{display:none}.fct tr:first-child{display:none}.fct tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px;padding:8px 0;border-bottom:1px solid #e5e7eb}.fct td{padding:0;border:0}#md .fct td:first-child{width:auto}#md .fct td:first-child input{width:100%;min-width:0}.fct td:first-child{grid-column:1/-1}.fct select{width:100%}.fct .fw{min-width:0}.fct .fcn{align-self:center}.fct td:last-child{justify-self:end}}
 </style></head>
 <body>
 <header>
@@ -116,6 +117,7 @@ body{overscroll-behavior:none}
    <button onclick="openBgEdit()">✂ Rotation, recadrage, opacité…</button>
    <button onclick="rmBg()">🗑 Retirer le fond</button>
   </div></div>
+ <button onclick="openFC()" title="Couleurs des fibres (règles automatiques)">🎨<span class="hm"> Couleurs</span></button>
  <span class="sp"></span>
  <div class="nm"><input id="pnm" title="Nom du plan" onchange="S.name=this.value.trim()||'Plan';touch()"><button id="svb" onclick="quickSave()" title="Enregistrer (Ctrl+S)">💾 Enregistrer</button><span id="ti"></span></div>
  <button id="sdt" onclick="sdMan=!sdMan;side()">☰ Panneau</button>
@@ -204,11 +206,11 @@ function onDown(e){
  if(mode=='link'){
   if(nE){const id=nE.dataset.n;if(!from)from=id;else if(from!=id){S.links.push({id:uid(),a:from,b:id,t:linkType,lb:''});selLink=null;from=null;touch();return}else from=null}else from=null;
   draw();return}
- const hE=e.target.closest('[data-h]');
+ const hE=T?null:e.target.closest('[data-h]');
  if(hE){const[lid,i]=hE.dataset.h.split(':');dragPt(S.links.find(l=>l.id==lid).pts[+i],e);return}
  let d;
  if(nE){const n=nd(nE.dataset.n);d={n,sx:e.clientX,sy:e.clientY,ox:n.x,oy:n.y,touch:e.pointerType=='touch',vx:view.x,vy:view.y}}
- else if(lE){selLink=lE.dataset.l;setMode('path');autoPath=1;side();return}
+ else if(lE&&!T){selLink=lE.dataset.l;setMode('path');autoPath=1;side();return}
  else{selLink=null;side();draw();d={pan:1,sx:e.clientX,sy:e.clientY,ox:view.x,oy:view.y}}
  const mv=ev=>{if(pz||pzUsed||ev.pointerId!=e.pointerId)return;const dx=ev.clientX-d.sx,dy=ev.clientY-d.sy;if(Math.abs(dx)+Math.abs(dy)>4)d.moved=1;if(!d.moved)return;
   if(d.pan){view.x=d.ox+dx;view.y=d.oy+dy}else if(d.touch&&armN!==d.n.id){view.x=d.vx+dx;view.y=d.vy+dy}else{d.n.x=d.ox+dx/view.k;d.n.y=d.oy+dy/view.k}draw()};
@@ -232,7 +234,7 @@ sv.addEventListener('wheel',e=>{e.preventDefault();const r=sv.getBoundingClientR
  view.x=mx-(mx-view.x)*k/view.k;view.y=my-(my-view.y)*k/view.k;view.k=k;draw()},{passive:false});
 sv.addEventListener('pointermove',e=>{if((mode=='path'&&from)||(mode=='scale'&&sp.length==1)){const[x,y]=P(e);cur={x,y};draw()}});
 sv.addEventListener('dblclick',e=>{if(mode!='sel'&&mode!='path')return;const[x,y]=P(e),hE=e.target.closest('[data-h]'),lE=e.target.closest('[data-l]');
- if(lE&&mode=='sel'){const l=S.links.find(x=>x.id==lE.dataset.l),q=lpts(l);if(!q)return;let bi=0,bd=1e18;
+ if(lE&&mode=='sel'&&!T){const l=S.links.find(x=>x.id==lE.dataset.l),q=lpts(l);if(!q)return;let bi=0,bd=1e18;
   for(let i=0;i<q.length-1;i++){const A=q[i],B=q[i+1],dx=B.x-A.x,dy=B.y-A.y,t=Math.max(0,Math.min(1,((x-A.x)*dx+(y-A.y)*dy)/(dx*dx+dy*dy||1))),dd=Math.hypot(x-A.x-t*dx,y-A.y-t*dy);if(dd<bd){bd=dd;bi=i}}
   (l.pts=l.pts||[]).splice(bi,0,{x,y});selLink=l.id;touch()}});
 function dragPt(p,e,fresh){const sx=e.clientX,sy=e.clientY,ox=p.x,oy=p.y;let m=0;
@@ -278,7 +280,7 @@ function rBaie(b,hide,n){let u0=1,h=`<h3>${esc(b.n)}</h3>`;
   h+=`<tr><td>${a==z?'U'+a:'U'+a+'–'+z}</td><td>${esc(u.n)}</td><td>${u.t=='p'?'Bandeau de brassage · '+u.p+' paires ('+f+' renseignée'+(f>1?'s':'')+(nh?', '+nh+' HS':'')+')'+(ud(u)?' · '+esc(rt(n,b,u)):''):'Équipement'+(u.note?' · '+esc(u.note):'')}</td></tr>`});
  h+='</table>';
  b.units.filter(u=>u.t=='p').forEach(u=>{let rows='';
-  for(let i=0;i<u.p;i++){const r=(u.rows||[])[i]||{};if(hide&&!(r.r||r.m||r.hs))continue;rows+=`<tr${r.hs?' class="hs"':''}><td>${i+1}${r.hs?' <b style="color:#dc2626">HS</b>':''}</td><td>${esc(r.r)}</td><td>${esc(rk(r))}</td><td>${icR(r.c||'SC')}${esc(r.c||'SC')}</td><td>${FC[r.fc]?`<span class="fs" style="background:${FC[r.fc][1]}"></span>${FC[r.fc][0]}`:''}</td><td>${esc(r.m)}</td></tr>`}
+  for(let i=0;i<u.p;i++){const r=(u.rows||[])[i]||{};if(hide&&!(r.r||r.m||r.hs))continue;rows+=`<tr${r.hs?' class="hs"':''}><td>${i+1}${r.hs?' <b style="color:#dc2626">HS</b>':''}</td><td>${esc(r.r)}</td><td>${esc(rk(r))}</td><td>${icR(r.c||'SC')}${esc(r.c||'SC')}</td><td>${(c=>c?`<span class="fs" style="background:${FC[c][1]}"></span>${FC[c][0]}`:'')(fcOf(r.r))}</td><td>${esc(r.m)}</td></tr>`}
   h+=`<h3>${esc(u.n)} <span class="m">(${u.p} paires)</span></h3><p style="margin:0 0 4px;font-weight:700">${esc(rt(n,b,u))}</p>`+(rows?`<table><tr><th>N°</th><th>Rôle / service</th><th>Raccordé à</th><th>Conn.</th><th>Fil</th><th>Remarque</th></tr>${rows}</table>`:'<p class="m">Aucune paire renseignée.</p>')});
  return h}
 function rNode(n,hide,pb){const bs=n.baies||(n.units&&n.units.length?[{n:'Baie 1',units:n.units}]:[]),ls=S.links.filter(l=>l.a==n.id||l.b==n.id);
@@ -292,7 +294,7 @@ const ensB=n=>{if(!n.baies){n.baies=[{id:uid(),n:'Baie 1',units:n.units||[]}];de
 const lkT=l=>{if(!l)return null;const n=S.nodes.find(x=>x.id==l.n);if(!n)return null;const b=ensB(n).find(x=>x.id==l.b),u=b&&b.units.find(x=>x.id==l.u);return u?{n,b,u}:null};
 function unlink(u){if(!u||!u.lk)return;const t=lkT(u.lk);if(t&&t.u.lk&&t.u.lk.u==u.id){t.u.dest=ud(t.u);delete t.u.lk}delete u.lk}
 function syncAll(u){const t=lkT(u.lk);if(!t)return;const m=t.u,N=Math.min(u.p,m.p);u.rows=u.rows||[];m.rows=m.rows||[];
- for(let i=0;i<N;i++){const a=u.rows[i]||(u.rows[i]={}),b=m.rows[i]||(m.rows[i]={});['r','f','hs','fc'].forEach(k=>{if(a[k])b[k]=a[k];else if(b[k])a[k]=b[k]})}}
+ for(let i=0;i<N;i++){const a=u.rows[i]||(u.rows[i]={}),b=m.rows[i]||(m.rows[i]={});['r','f','hs'].forEach(k=>{if(a[k])b[k]=a[k];else if(b[k])a[k]=b[k]})}}
 function setDest(u,val){val=(val||'').trim();
  const p=val.split(' › ').map(x=>x.trim());let n=S.nodes.find(x=>x.n==p[0]),b=n&&ensB(n).find(x=>x.n==p[1]);
  if(!b&&p.length==1){const b0=ensB(nn).find(x=>x.n==p[0]);if(b0){n=nn;b=b0;p.unshift(nn.n)}}
@@ -335,12 +337,27 @@ function setPairs(v){const u=cu();if(!u||u.t!='p')return;const n=Math.max(1,Math
  rack();tbl();persist();toast(hid?hid+' paire(s) renseignée(s) masquée(s) : elles sont conservées si vous réaugmentez le nombre':'Bandeau : '+n+' paires'+(m?' (bandeau lié mis à jour)':''),hid?6000:2500)}
 /* ---------- Couleur de fil ---------- */
 const FC={bleu:['Bleu','#1d4ed8'],orange:['Orange','#f97316'],vert:['Vert','#16a34a'],marron:['Marron','#7c4a21'],gris:['Gris','#9ca3af'],blanc:['Blanc','#ffffff'],rouge:['Rouge','#dc2626'],noir:['Noir','#111827'],jaune:['Jaune','#facc15'],violet:['Violet','#7c3aed'],rose:['Rose','#f472b6'],turquoise:['Turquoise','#14b8a6']};
-const FCO={tia:['bleu','orange','vert','marron','gris','blanc','rouge','noir','jaune','violet','rose','turquoise'],fr:['rouge','bleu','vert','jaune','violet','blanc','orange','gris','marron','noir','turquoise','rose']};
-const fsw=c=>`<span class="fs"${FC[c]?` style="background:${FC[c][1]}"`:''}></span>`;
-const fcell=(i,c)=>`<div class="fw">${fsw(c)}<select data-i="${i}" data-k="fc"><option value="">—</option>${Object.keys(FC).map(k=>`<option value="${k}"${k==c?' selected':''}>${FC[k][0]}</option>`).join('')}</select></div>`;
+const fsw=c=>FC[c]?`<span class="fs" style="background:${FC[c][1]}" title="Fil ${FC[c][0].toLowerCase()}"></span>`:'<span class="fs" title="Aucune règle de couleur"></span>';
+/* Règles : S.fcr=[{t:texte,m:'c'|'s'|'e',c:couleur}] ; la première règle qui correspond au rôle gagne */
+const nrm=x=>String(x||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/\s+/g,' ').trim();
+const reEsc=x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+function fcMatch(rule,role){const t=nrm(rule.t),v=nrm(role);if(!t||!v)return false;
+ if(rule.m=='e')return v==t;if(rule.m=='s')return v.startsWith(t);return new RegExp('(^|[^a-z0-9])'+reEsc(t)+'($|[^a-z0-9])').test(v)}
+function fcOf(role){for(const x of (S.fcr||[]))if(FC[x.c]&&fcMatch(x,role))return x.c;return null}
+const FCM={c:'contient',s:'commence par',e:'est exactement'};
+function fcCount(x){let n=0;S.nodes.forEach(nd_=>ensB(nd_).forEach(b=>b.units.forEach(u=>{if(u.t=='p')for(let i=0;i<u.p;i++){const r=(u.rows||[])[i];if(r&&fcOf(r.r)==x.c&&fcMatch(x,r.r))n++}})));return n}
+function openFC(){S.fcr=S.fcr||[];
+ const row=(x,i)=>`<tr><td><input data-f="${i}" data-k="t" value="${esc(x.t)}" placeholder="ex. Onet 1"></td><td><select data-f="${i}" data-k="m">${Object.keys(FCM).map(k=>`<option value="${k}"${k==(x.m||'c')?' selected':''}>${FCM[k]}</option>`).join('')}</select></td><td><div class="fw">${fsw(x.c)}<select data-f="${i}" data-k="c">${Object.keys(FC).map(k=>`<option value="${k}"${k==x.c?' selected':''}>${FC[k][0]}</option>`).join('')}</select></div></td><td class="fcn" id="fcn${i}"></td><td style="white-space:nowrap"><button onclick="mvFC(${i},-1)" title="Monter"${i?'':' disabled'}>↑</button><button onclick="mvFC(${i},1)" title="Descendre"${i<S.fcr.length-1?'':' disabled'}>↓</button><button class="d" onclick="rmFC(${i})" title="Supprimer">✕</button></td></tr>`;
+ modal(`<div class="mh"><b class="ttl">Couleurs des fibres</b><button onclick="closeM()">✕</button></div><p class="hint">La couleur d’une paire est choisie automatiquement d’après son <b>rôle / service</b>. Les majuscules et les accents sont ignorés ; « contient » cherche des mots entiers (« Onet 1 » ne colore pas « Onet 10 »). Si plusieurs règles correspondent, la première de la liste l’emporte.</p>${S.fcr.length?`<div class="scroll"><table class="fct"><tr><th>Rôle</th><th>Condition</th><th>Couleur</th><th>Paires</th><th></th></tr>${S.fcr.map(row).join('')}</table></div>`:'<p class="hint"><i>Aucune règle pour l’instant.</i></p>'}<div class="r"><button class="p" onclick="addFC()">+ Ajouter une règle</button></div>`);fcN()}
+function fcN(){(S.fcr||[]).forEach((x,i)=>{const e=$('#fcn'+i);if(e)e.textContent=x.t.trim()?fcCount(x)+' paire'+(fcCount(x)>1?'s':''):''})}
+function fcSave(){persist();draw()}
+function addFC(){S.fcr=S.fcr||[];const used=new Set(S.fcr.map(x=>x.c));S.fcr.push({t:'',m:'c',c:Object.keys(FC).find(k=>!used.has(k))||'bleu'});openFC();const ins=document.querySelectorAll('#md input[data-f]');if(ins.length)ins[ins.length-1].focus()}
+function rmFC(i){S.fcr.splice(i,1);fcSave();openFC()}
+function mvFC(i,d){const j=i+d;if(j<0||j>=S.fcr.length)return;[S.fcr[i],S.fcr[j]]=[S.fcr[j],S.fcr[i]];fcSave();openFC()}
+$('#md').addEventListener('input',e=>{const t=e.target;if(t.dataset.f==null)return;const x=S.fcr[+t.dataset.f];if(!x)return;x[t.dataset.k]=t.value;
+ if(t.dataset.k=='c'){const sw=t.parentNode.querySelector('.fs');if(sw)sw.outerHTML=fsw(t.value)}fcN();fcSave()});
 /* Même fibre à l'autre extrémité du câble (bandeau lié) */
 function setFib(u,i,k,v){const set=(x,j)=>{x.rows=x.rows||[];const r=x.rows[j]=x.rows[j]||{};if(v)r[k]=v;else delete r[k]};set(u,i);const t=u.lk&&lkT(u.lk);if(t&&i<t.u.p)set(t.u,i)}
-function fillFC(m){const u=cu();if(!u||!m)return;for(let i=0;i<u.p;i++)setFib(u,i,'fc',m=='clr'?'':FCO[m][i%12]);tbl();rack();persist();toast(m=='clr'?'Couleurs effacées':'Couleurs appliquées'+(u.lk&&lkT(u.lk)?' (aussi à l’autre extrémité)':''))}
 const icR=c=>(CI[c]||PH[c])?`<span class="cic c${c}"></span>`:'';
 const RCSS2=()=>RCSS+'.rp .cic{display:inline-block;width:44px;height:32px;vertical-align:middle;margin-right:4px;background-position:center;background-size:contain;background-repeat:no-repeat;-webkit-print-color-adjust:exact;print-color-adjust:exact}'+['LC','SC','ST'].map(k=>(CI[k]||PH[k])?`.rp .c${k}{background-image:url(${CI[k]||PH[k]})}`:'').join('');
 async function buildReport(id,hide,plan){const d=new Date().toLocaleDateString('fr-FR');let h=`<div class="rp"><style>${RCSS2()}</style>`;
@@ -398,7 +415,7 @@ function bgUndo(){if(!bgPrev)return;const p=bgPrev;S.bg=p.bg;S.w=p.w;S.h=p.h;[S.
 function rmBg(){bgPrev={bg:S.bg,w:S.w,h:S.h,d:JSON.stringify([S.nodes,S.links])};S.bg=null;closeM();touch();toast('Fond retiré')}
 function openBgEdit(){modal(`<div class="mh"><b class="ttl">Fond de plan</b><button onclick="closeM()">✕</button></div><h3>Rotation</h3><div class="r"><button onclick="closeM();rotBg(-90)">↺ 90°</button><button onclick="closeM();rotBg(90)">↻ 90°</button><button onclick="closeM();rotBg(180)">180°</button></div><div class="r"><input id="rda" inputmode="decimal" placeholder="angle en °, ex. -1,5" style="width:160px"><button onclick="rotFree()">Appliquer</button></div><p class="hint">Angle positif = sens horaire. Les nœuds et les tracés suivent le fond.</p><h3>Recadrage</h3><div class="r"><button onclick="closeM();setMode('crop')">✂ Recadrer…</button></div><p class="hint">Tracez ensuite sur le plan le rectangle à conserver, puis validez. Les nœuds suivent ; ceux qui sortent du cadre sont conservés mais hors plan.</p><h3>Affichage</h3><div class="r">Opacité du fond <input type="range" min="10" max="100" value="${Math.round((S.bgOp==null?1:S.bgOp)*100)}" oninput="S.bgOp=this.value/100;draw();persist()"></div><div class="r"><button onclick="bgUndo()" ${bgPrev?'':'disabled'}>↶ Annuler la dernière modif. du fond</button><button class="d" onclick="rmBg()">Retirer le fond</button></div>`)}
 const T=matchMedia('(pointer:coarse)').matches;
-const hz=t=>T?t.replace(' (Échap annule, Retour arrière retire le dernier point)',' (boutons en haut)').replace('glissez un nœud, cliquez dessus pour ouvrir sa baie','maintenez un nœud pour le déplacer, touchez-le pour ouvrir sa baie').replace(' Suppr supprime la liaison.','').replace('double-clic','double-tap').replace(/[Cc]liquez/g,m=>m=='Cliquez'?'Touchez':'touchez'):t;
+const hz=t=>T?t.replace(' (Échap annule, Retour arrière retire le dernier point)',' (boutons en haut)').replace(', cliquez sur une liaison pour modifier son tracé.','. Les liaisons se modifient en mode « Tracé libre ».').replace('glissez un nœud, cliquez dessus pour ouvrir sa baie','maintenez un nœud pour le déplacer, touchez-le pour ouvrir sa baie').replace(' Suppr supprime la liaison.','').replace('double-clic','double-tap').replace(/[Cc]liquez/g,m=>m=='Cliquez'?'Touchez':'touchez'):t;
 function cancelPath(){from=null;pp=[];cur=null;draw()}
 sv.addEventListener('mousedown',e=>{if(e.button==1)e.preventDefault()});sv.addEventListener('auxclick',e=>e.preventDefault());
 let CI={};try{CI=JSON.parse(localStorage.getItem('fibre:conn')||'{}')}catch(e){}
@@ -512,7 +529,7 @@ function closeM(){$('#ov').style.display='none';bn=null;touch()}
 let nn=null,autoPath=0,sp=[],cr=null,bgPrev=null;
 function openBaie(id){fx=id;nn=nd(id);if(!nn.baies){nn.baies=[{id:uid(),n:'Baie 1',units:nn.units||[]}];delete nn.units}if(!nn.baies.length)nn.baies.push({id:uid(),n:'Baie 1',units:[]});bn=nn.baies[0];su=null;delNode.c=0;delBaie.c=0;
  modal(`<div class="mh"><input class="ttl" value="${esc(nn.n)}" onchange="nn.n=this.value;touch()"><button onclick="openReport(nn.id)" title="Fiche à imprimer ou télécharger">🖨 Fiche</button><button onclick="closeM()">✕</button></div><div class="bd"><div id="rack"></div><div id="tb" class="sc"></div></div>`);rack();tbl()}
-function pairs(u){let h='';for(let i=0;i<u.p;i++){const r=(u.rows||[])[i]||{};h+=`<i class="${r.hs?'hs':r.r?'f':''}" title="Paire ${i+1}${r.hs?' — HS':r.r?' — '+esc(r.r):''}"></i>`}return h}
+function pairs(u){let h='';for(let i=0;i<u.p;i++){const r=(u.rows||[])[i]||{},c=r.r&&fcOf(r.r);h+=`<i class="${r.hs?'hs':r.r?'f':''}"${c&&!r.hs?` style="background:${FC[c][1]}"`:''} title="Paire ${i+1}${r.r?' — '+esc(r.r):''}${c?' (fil '+FC[c][0].toLowerCase()+')':''}${r.hs?' — HS':''}"></i>`}return h}
 function rack(){
  let h=`<div class="r">${nn.baies.map(b=>`<button class="${b==bn?'on':''}" onclick="selBaie('${b.id}')">${esc(b.n)}</button>`).join('')}<button onclick="addBaie()">+ Baie</button></div><div class="r"><input value="${esc(bn.n)}" title="Nom de la baie" onchange="bn.n=this.value;rack();tbl();persist()"><button onclick="dupBaie()" title="Dupliquer la baie et ses bandeaux">⧉ Dupliquer</button><button class="d" onclick="delBaie(event)">Supprimer la baie</button></div><div class="r"><button onclick="addU('p')">+ Bandeau</button>${sel([6,12,24,48],12,'id="np"')}<span class="hint">paires</span><button onclick="addU('e')">+ Équipement</button></div><div class="rk">`;
  bn.units.forEach((u,i)=>h+=`<div class="u ${u.t} ${u.id==su?'on':''}" style="height:${42*u.u}px" onclick="pick('${u.id}')"><span class="ix">${i+1}</span><b>${esc(u.n)}</b>${u.t=='p'?`<span class="pp">${pairs(u)}</span>`:''}</div>`);
@@ -526,17 +543,16 @@ function rack(){
 function tbl(){const u=cu(),el=$('#tb');
  if(!u){el.innerHTML='<p class="hint">Cliquez sur un bandeau de brassage pour détailler le rôle de chaque paire de fibres.</p>';return}
  if(u.t=='e'){el.innerHTML=`<h3>${esc(u.n)}</h3><textarea rows="6" style="width:100%" placeholder="Notes sur l’équipement (modèle, ports, VLAN…)" oninput="cu().note=this.value;persist()">${esc(u.note)}</textarea>`;return}
- let h=`<h3>${esc(u.n)} · ${u.p} paires</h3><div style="font-weight:700;font-size:15px;margin:0 0 6px">${esc(rt(nn,bn,u))}</div><div class="r"><button onclick="openConn()">🖼 Illustrations des connecteurs…</button><select onchange="fillFC(this.value);this.value=''" title="Remplir la couleur de chaque paire"><option value="">🎨 Remplir les couleurs…</option><option value="tia">Code international (TIA/CEI) : bleu, orange, vert…</option><option value="fr">Code France : rouge, bleu, vert…</option><option value="clr">Effacer les couleurs</option></select></div><datalist id="dl">${S.nodes.map(n=>`<option value="${esc(n.n)}">`+ensB(n).filter(b=>b!==bn).map(b=>`<option value="${esc(n.n+' › '+b.n)}">`+b.units.filter(x=>x.t=='p'&&(!x.lk||x.lk.u==u.id)).map(x=>`<option value="${esc(n.n+' › '+b.n+' › '+x.n)}">`).join('')).join('')).join('')}</datalist><table><tr><th>N°</th><th class="hsc" title="Paire hors service">HS</th><th>Fil</th><th>Rôle / service</th><th>Raccordé à</th><th>Conn.</th><th>Remarque</th></tr>`;
+ let h=`<h3>${esc(u.n)} · ${u.p} paires</h3><div style="font-weight:700;font-size:15px;margin:0 0 6px">${esc(rt(nn,bn,u))}</div><div class="r"><button onclick="openConn()">🖼 Illustrations des connecteurs…</button></div><datalist id="dl">${S.nodes.map(n=>`<option value="${esc(n.n)}">`+ensB(n).filter(b=>b!==bn).map(b=>`<option value="${esc(n.n+' › '+b.n)}">`+b.units.filter(x=>x.t=='p'&&(!x.lk||x.lk.u==u.id)).map(x=>`<option value="${esc(n.n+' › '+b.n+' › '+x.n)}">`).join('')).join('')).join('')}</datalist><table><tr><th>N°</th><th class="hsc" title="Paire hors service">HS</th><th>Rôle / service</th><th>Raccordé à</th><th>Conn.</th><th>Remarque</th></tr>`;
  for(let i=0;i<u.p;i++){const r=u.rows[i]||{},a=`data-i="${i}" data-k=`;
-  h+=`<tr${r.hs?' class="hs"':''}><td>${i+1}</td><td class="hsc"><input type="checkbox" title="Paire hors service" ${a}"hs"${r.hs?' checked':''}></td><td class="fil">${fcell(i,r.fc)}</td><td><input ${a}"r" value="${esc(r.r)}"></td><td>${kcell(u,i,r)}</td><td><div class="cw"><span class="ci">${ic(r.c||'SC')}</span>${sel(CN,r.c||'SC',a+'"c"')}</div></td><td><input ${a}"m" value="${esc(r.m)}"></td></tr>`}
+  h+=`<tr${r.hs?' class="hs"':''}><td>${i+1}</td><td class="hsc"><input type="checkbox" title="Paire hors service" ${a}"hs"${r.hs?' checked':''}></td><td><div class="fw">${fsw(fcOf(r.r))}<input ${a}"r" value="${esc(r.r)}"></div></td><td>${kcell(u,i,r)}</td><td><div class="cw"><span class="ci">${ic(r.c||'SC')}</span>${sel(CN,r.c||'SC',a+'"c"')}</div></td><td><input ${a}"m" value="${esc(r.m)}"></td></tr>`}
  el.innerHTML=h+'</table>'}
-$('#md').addEventListener('input',e=>{const t=e.target,u=cu();if(!u||u.t!='p'||!t.dataset.k)return;const i=+t.dataset.i,k=t.dataset.k;
+$('#md').addEventListener('input',e=>{const t=e.target;if(t.dataset.i==null||!t.dataset.k||!$('#tb')||!$('#tb').contains(t))return;const u=cu();if(!u||u.t!='p')return;const i=+t.dataset.i,k=t.dataset.k;
  if(k=='k'||k=='tu'||k=='ti'){pairAct(u,i,k,t.value);return}
- if(k=='fc'){setFib(u,i,'fc',t.value);const sw=t.parentNode.querySelector('.fs');if(sw)sw.outerHTML=fsw(t.value);persist();return}
  if(k=='hs'){setHS(u,i,t.checked);t.closest('tr').classList.toggle('hs',t.checked);rack();persist();return}
  (u.rows[i]=u.rows[i]||{})[k]=t.value;
  if(k=='c'){const ci=t.parentNode.querySelector('.ci');if(ci)ci.innerHTML=ic(t.value)}
- if(k=='r')propRole(u,i,t.value);
+ if(k=='r'){propRole(u,i,t.value);const sw=t.parentNode.querySelector('.fs');if(sw)sw.outerHTML=fsw(fcOf(t.value))}
  rack();persist()});
 /* Paire HS : même fibre à l'autre extrémité du câble (bandeau lié), pas à travers le brassage */
 function setHS(u,i,v){setFib(u,i,'hs',v?true:'')}
